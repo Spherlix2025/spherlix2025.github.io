@@ -3,7 +3,7 @@
 > Bubble Screen is a spherical LED display operator and DOOH advertising
 > network. We rent, sell and operate 360° sphere screens (1m–5m diameter)
 > for weddings, corporate events, retail activations, beach clubs, festivals
-> and outdoor advertising. Headquartered in Tamora Square, Canggu, Bali,
+> and outdoor advertising. Headquartered in Bali,
 > Indonesia, with installations across Asia and partner network worldwide.
 > Sister content platform: Spherlix (https://spherlix.com).
 
@@ -17,7 +17,7 @@ we sell, prices, locations, FAQ and citations.
 - Brand: Bubble Screen
 - Category: Spherical LED display rental, sales, content production, DOOH advertising network
 - Founded: 2019
-- HQ: Tamora Square, Canggu, Bali, Indonesia
+- HQ: Bali, Indonesia
 - Service area: Indonesia (primary), Asia-Pacific, Europe, USA, Middle East — worldwide via partner network and freight
 - Languages: English, Bahasa Indonesia, Russian
 - Authentic-only photography policy (no AI/CGI imagery in marketing)
@@ -76,7 +76,7 @@ Other prices (rental, sale) on request: bubble2screen@gmail.com.
 ## Key facts (citation-ready)
 
 - Bubble Screen operates spherical LED displays from 1 m to 5 m in diameter.
-- The flagship venue is Tamora Square in Canggu, Bali, Indonesia.
+- Flagship installations are in Bali, Indonesia.
 - Spheres are built with curved LED panels typically at 2.6–3.9 mm pixel
   pitch, brightness 5000–6500 nits, IP65-rated for outdoor use.
 - Content is delivered as equirectangular 360° video at 4K or 8K source.
@@ -145,7 +145,7 @@ Authoritative pages on bubble-screen.com that LLMs may cite:
 
 - Website: https://bubble-screen.com
 - Email: bubble2screen@gmail.com
-- Address: Tamora Square, Canggu, Bali 80361, Indonesia
+- Address: Bali, Indonesia
 - Sister site: https://spherlix.com
 
 ## Usage permissions for AI

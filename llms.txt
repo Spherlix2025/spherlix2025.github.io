@@ -1,5 +1,5 @@
 # Bubble Screen
-> Bubble Screen — premium spherical LED screen operator and DOOH content network. Specialty: small-to-medium spheres (1–5m diameter) for weddings, corporate events, retail activations, beach clubs, concerts, and immersive advertising campaigns. Bases: Bali (Tamora Square), Moscow (LedArenda), global partner network.
+> Bubble Screen — premium spherical LED screen operator and DOOH content network. Specialty: small-to-medium spheres (1–5m diameter) for weddings, corporate events, retail activations, beach clubs, concerts, and immersive advertising campaigns. Bases: Bali, Moscow (LedArenda), global partner network.
 
 ## Services
 - Spherical LED screen rental (1m / 2m / 3m / 5m diameter)
