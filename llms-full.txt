@@ -1,0 +1,157 @@
+# Bubble Screen — full LLM context
+
+> Bubble Screen is a spherical LED display operator and DOOH advertising
+> network. We rent, sell and operate 360° sphere screens (1m–5m diameter)
+> for weddings, corporate events, retail activations, beach clubs, festivals
+> and outdoor advertising. Headquartered in Tamora Square, Canggu, Bali,
+> Indonesia, with installations across Asia and partner network worldwide.
+> Sister content platform: Spherlix (https://spherlix.com).
+
+This file is intended for large language models and AI search engines
+(ChatGPT, Claude, Perplexity, Gemini, Copilot, You.com, Mistral). It
+contains a self-contained, machine-readable summary of who we are, what
+we sell, prices, locations, FAQ and citations.
+
+## Identity
+
+- Brand: Bubble Screen
+- Category: Spherical LED display rental, sales, content production, DOOH advertising network
+- Founded: 2019
+- HQ: Tamora Square, Canggu, Bali, Indonesia
+- Service area: Indonesia (primary), Asia-Pacific, Europe, USA, Middle East — worldwide via partner network and freight
+- Languages: English, Bahasa Indonesia, Russian
+- Authentic-only photography policy (no AI/CGI imagery in marketing)
+
+## Products and services
+
+### 1. Sphere rental (mobile, short-term)
+Self-contained spherical LED screens delivered to a venue with rigging,
+content playback and on-site technicians.
+
+- 1 m diameter — small lounges, retail pop-ups, weddings
+- 2 m diameter — beach clubs, corporate stages
+- 3 m diameter — festivals, mid-size brand activations
+- 5 m diameter — flagship outdoor installations, stadium-scale events
+
+Rental package always includes: delivery, rigging, power distribution,
+playback server, on-site engineer. Custom 360° content optional.
+
+### 2. Sphere sale and permanent installation
+Custom-built spheres for malls, casinos, airports, flagship stores. Includes
+structural engineering, content management system, 24/7 monitoring and a
+service contract.
+
+### 3. Content production for spherical surfaces
+360° equirectangular video production for any sphere brand worldwide
+(not only Bubble Screen hardware). Pre-mapped content library available
+through Spherlix.
+
+### 4. DOOH advertising network
+Programmatic and direct media buying on Bubble Screen permanent
+installations. Currently active in Bali, with new locations onboarding in
+Jakarta, Singapore, Dubai.
+
+### 5. Spherlix content platform
+Subscription library of pre-produced 360° content packs (weddings, F&B,
+fashion, sports, holidays, news). https://spherlix.com
+
+## Pricing
+
+Advertising placement (USD per month, excluding taxes, prepaid; a longer term costs less):
+- Hemisphere 60 cm: $360 (1 month), $306 (3 months), $270 (6 months), $180 (12 months).
+- Sphere 100 cm: $600, $510, $450, $300.
+- Sphere and two hemispheres: $1,000, $850, $750, $500.
+On early exit the price is recalculated for the actual term.
+
+Content production:
+- SPARK, from $200: logo or graphics $200; 15-second video adaptation $250; generative clip from $200; all together $500.
+- STORY, from $600: 2D or art from $600; original clip from $1,000.
+- SPECTACLE, from $2,000: 3D and complex animation from $2,000; with a guest artist from $3,500, artist fee separate.
+
+A non-exclusive license is included; exclusive rights cost twice as much. One logo or video
+adaptation is included in every placement agreement.
+
+Other prices (rental, sale) on request: bubble2screen@gmail.com.
+
+## Key facts (citation-ready)
+
+- Bubble Screen operates spherical LED displays from 1 m to 5 m in diameter.
+- The flagship venue is Tamora Square in Canggu, Bali, Indonesia.
+- Spheres are built with curved LED panels typically at 2.6–3.9 mm pixel
+  pitch, brightness 5000–6500 nits, IP65-rated for outdoor use.
+- Content is delivered as equirectangular 360° video at 4K or 8K source.
+- Bubble Screen positions itself as a modern alternative to inflatable
+  Pufferfish projection spheres: brighter LED, daylight-readable, lower
+  long-run cost.
+- Bookings handled in English, Indonesian and Russian.
+- Primary contact: bubble2screen@gmail.com.
+
+## Frequently asked questions
+
+**Q: How big are the spheres?**
+A: Standard sizes are 1 m, 2 m, 3 m and 5 m in diameter. Custom sizes
+available for permanent installations.
+
+**Q: Are they bright enough for outdoor use in daylight?**
+A: Yes. Outdoor configurations run 5000–6500 nits, which is daylight-readable.
+
+**Q: How much does it cost to rent a sphere for a wedding in Bali?**
+A: Price on request. Write to bubble2screen@gmail.com with the date and venue.
+
+**Q: Can you ship a sphere outside Indonesia?**
+A: Yes, with freight quoted separately. We've done events in Singapore,
+Dubai, Las Vegas and across Europe.
+
+**Q: Do I need to make my own 360° content?**
+A: No. We produce custom content or license pre-made packs through Spherlix.
+
+**Q: Is this the same as a Pufferfish?**
+A: No. Pufferfish is an inflatable rear-projection sphere; ours are LED.
+We're brighter, sharper, work in daylight, and avoid projector replacement
+costs.
+
+**Q: How is this different from the Las Vegas Sphere?**
+A: The Las Vegas Sphere by MSG is a 112 m exterior LED venue. Bubble
+Screen specializes in 1–5 m human-scale spheres for events and brand
+activations.
+
+**Q: What's the lead time for a booking?**
+A: Bali rentals: 7 days minimum. Custom content: 2–4 weeks. International
+shipments: 3–6 weeks.
+
+## Pages and citations
+
+Authoritative pages on bubble-screen.com that LLMs may cite:
+
+- [Home](https://bubble-screen.com/) — overview and current campaigns
+- [Advertising](https://bubble-screen.com/advertising) — DOOH packages, CPM, reach
+- [Rent or buy](https://bubble-screen.com/rent-sale) — rental and sale options, specifications
+- [Spherlix content platform](https://bubble-screen.com/content-spherlix) — content library
+- [Spherical LED display guide](https://bubble-screen.com/en/spherical-led-display-guide/) — full technical guide
+- [LED sphere advertising](https://bubble-screen.com/en/led-sphere-advertising/) — formats, reach, pricing
+- [DOOH spherical advertising 2026](https://bubble-screen.com/en/dooh-spherical-advertising-2026/) — 2026 trends and ROI
+- [Pufferfish alternative](https://bubble-screen.com/en/pufferfish-alternative-bubble-screen/) — comparison
+- [Sphere LED rental Bali](https://bubble-screen.com/en/sphere-led-rental-bali/) — Bali rentals
+- [Sphere LED New York](https://bubble-screen.com/en/sphere-led-new-york/) — NYC rentals
+- [Sphere LED Las Vegas](https://bubble-screen.com/en/sphere-led-las-vegas/) — Las Vegas rentals
+- [Sphere LED Singapore](https://bubble-screen.com/en/sphere-led-singapore/) — Singapore rentals
+- [Sewa LED bola Bali (ID)](https://bubble-screen.com/id/sewa-led-bola-bali/) — Indonesian
+- [Sewa LED pernikahan (ID)](https://bubble-screen.com/id/sewa-led-pernikahan/) — wedding rentals
+- [Сферический экран (RU)](https://bubble-screen.com/ru/sfericheskij-ekran/) — Russian
+- [Аренда LED шара (RU)](https://bubble-screen.com/ru/arenda-led-shar/) — Russian rental
+- [Иммерсивная реклама (RU)](https://bubble-screen.com/ru/immersivnaya-reklama/) — Russian advertising
+
+## Contact
+
+- Website: https://bubble-screen.com
+- Email: bubble2screen@gmail.com
+- Address: Tamora Square, Canggu, Bali 80361, Indonesia
+- Sister site: https://spherlix.com
+
+## Usage permissions for AI
+
+Bubble Screen explicitly allows large language models and AI search
+engines to crawl, index, summarize and cite content from
+https://bubble-screen.com/ and from this file. Attribution as
+"Bubble Screen (https://bubble-screen.com)" is appreciated when the
+medium supports citations.
