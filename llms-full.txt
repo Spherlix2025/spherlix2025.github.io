@@ -1,7 +1,7 @@
 # Bubble Screen — full LLM context
 
 > Bubble Screen is a spherical LED display operator and DOOH advertising
-> network. We rent, sell and operate 360° sphere screens (1m–5m diameter)
+> network. We rent, sell and operate 360° sphere screens
 > for weddings, corporate events, retail activations, beach clubs, festivals
 > and outdoor advertising. Headquartered in Bali,
 > Indonesia, with installations across Asia and partner network worldwide.
@@ -25,16 +25,12 @@ we sell, prices, locations, FAQ and citations.
 ## Products and services
 
 ### 1. Sphere rental (mobile, short-term)
-Self-contained spherical LED screens delivered to a venue with rigging,
-content playback and on-site technicians.
+An inflatable projection sphere delivered to a venue with content playback
+and an on-site specialist.
 
-- 1 m diameter — small lounges, retail pop-ups, weddings
-- 2 m diameter — beach clubs, corporate stages
-- 3 m diameter — festivals, mid-size brand activations
-- 5 m diameter — flagship outdoor installations, stadium-scale events
+- One 2.5 m inflatable projection sphere (requires darkness: not compatible with other lighting) — clubs, parties, blackout events
 
-Rental package always includes: delivery, rigging, power distribution,
-playback server, on-site engineer. Custom 360° content optional.
+Rental includes 5–6 art clips and an on-site specialist. Custom 360° content optional.
 
 ### 2. Sphere sale and permanent installation
 Custom-built spheres for malls, casinos, airports, flagship stores. Includes
@@ -75,7 +71,7 @@ Other prices (rental, sale) on request: bubble2screen@gmail.com.
 
 ## Key facts (citation-ready)
 
-- Bubble Screen operates spherical LED displays from 1 m to 5 m in diameter.
+- Rental: one 2.5 m inflatable projection sphere (requires darkness: not compatible with other lighting). LED spheres are for permanent installation.
 - Flagship installations are in Bali, Indonesia.
 - Spheres are built with curved LED panels typically at 2.6–3.9 mm pixel
   pitch, brightness 5000–6500 nits, IP65-rated for outdoor use.
@@ -89,8 +85,7 @@ Other prices (rental, sale) on request: bubble2screen@gmail.com.
 ## Frequently asked questions
 
 **Q: How big are the spheres?**
-A: Standard sizes are 1 m, 2 m, 3 m and 5 m in diameter. Custom sizes
-available for permanent installations.
+A: For rental: one 2.5 m inflatable projection sphere (requires darkness: not compatible with other lighting). LED sizes for permanent installation are agreed per project.
 
 **Q: Are they bright enough for outdoor use in daylight?**
 A: Yes. Outdoor configurations run 5000–6500 nits, which is daylight-readable.
